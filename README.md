@@ -14,9 +14,10 @@
 voidhyr {
     name:          "Dani Sam"
     aspiring_to:   "Software Engineer"
-    learning:      ["Julia", "Software development"]
+    learning:      ["Software development"]
     familiar_with: ["Go", "Python", "SQL", "Linux", "Git"]
     exploring: [
+        "IoT"
         "Simulation"
         "Efficient computing"
     ]
@@ -29,7 +30,7 @@ voidhyr {
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Julia-1E1E2E?style=for-the-badge&logo=julia&logoColor=9558B2" alt="Julia" />
+<img src="https://img.shields.io/badge/Nim-1E1E2E?style=for-the-badge&logo=nim&logoColor=FFE953" alt="Nim" />
  <img src="https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
  <img src="https://img.shields.io/badge/SQLite-1E1E2E?style=for-the-badge&logo=sqlite&logoColor=74C0FC" alt="SQLite" />
  <img src="https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
