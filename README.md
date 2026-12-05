@@ -30,7 +30,7 @@ voidhyr {
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/C%2B%2B-1E1E2E?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
+  <img src="https://img.shields.io/badge/Elixir-1E1E2E?style=for-the-badge&logo=elixir&logoColor=A98ACF" alt="Elixir" />
  <img src="https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
  <img src="https://img.shields.io/badge/SQLite-1E1E2E?style=for-the-badge&logo=sqlite&logoColor=74C0FC" alt="SQLite" />
  <img src="https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
