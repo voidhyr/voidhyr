@@ -14,8 +14,8 @@
 voidhyr {
     name:          "Dani Sam"
     aspiring_to:   "Software Engineer"
-    learning:      ["C++", "Software development"]
-    familiar_with: ["Go", "Python", "SQL", "Linux", "Git"]
+    learning:      ["Elixir", "Distributed systems"]
+    familiar_with: ["Linux", "Git", "Python", "SQL"]
     exploring: [
         "IoT"
         "Simulation"
@@ -30,7 +30,7 @@ voidhyr {
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Elixir-1E1E2E?style=for-the-badge&logo=elixir&logoColor=A98ACF" alt="Elixir" />
+<img src="https://img.shields.io/badge/Elixir-1E1E2E?style=for-the-badge&logo=elixir&logoColor=A98ACF" alt="Elixir" />
  <img src="https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
  <img src="https://img.shields.io/badge/SQLite-1E1E2E?style=for-the-badge&logo=sqlite&logoColor=74C0FC" alt="SQLite" />
  <img src="https://img.shields.io/badge/Linux-1E1E2E?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
